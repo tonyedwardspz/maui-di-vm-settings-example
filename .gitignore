@@ -1,0 +1,68 @@
+############################################
+# .NET / Visual Studio
+############################################
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+############################################
+# Rider / JetBrains
+############################################
+.idea/
+*.sln.iml
+
+############################################
+# Build / publish output
+############################################
+artifacts/
+TestResults/
+
+############################################
+# MAUI / Xamarin / Mobile
+############################################
+# iOS
+**/iOS/bin/
+**/iOS/obj/
+**/*.ipa
+**/*.dSYM.zip
+**/*.dSYM
+
+# Android
+**/Android/bin/
+**/Android/obj/
+**/*.apk
+**/*.aab
+
+# Mac Catalyst
+**/MacCatalyst/bin/
+**/MacCatalyst/obj/
+
+# Windows
+**/Windows/bin/
+**/Windows/obj/
+
+############################################
+# OS-specific
+############################################
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+############################################
+# Logs & temp
+############################################
+*.log
+*.tmp
+
+############################################
+# NuGet
+############################################
+# If you use packages.lock.json, keep it!
+# packages/
